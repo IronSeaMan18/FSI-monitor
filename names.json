@@ -984,7 +984,7 @@
  "FINNECO I|238": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1795790386.024728
+  "ts": 1796056252.7807055
  },
  "FPMC 32|184": {
   "status": "ok",
@@ -2221,7 +2221,7 @@
  "WEC DE KOONING|158": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1795790379.4583466
+  "ts": 1796056243.767583
  },
  "COE LUISA|139": {
   "status": "ok",
@@ -2612,5 +2612,49 @@
   "built": "2009",
   "loaVF": 160,
   "ts": 1795790389.3028886
+ },
+ "IJSSELVLIET|90": {
+  "status": "ok",
+  "imo": "1050832",
+  "flag": "NL",
+  "vtype": "General Cargo Ship",
+  "gt": 2783,
+  "dwt": 3853,
+  "built": "2025",
+  "loaVF": 88,
+  "ts": 1796056240.8690546
+ },
+ "SILVAMAR|90": {
+  "status": "ok",
+  "imo": "9313773",
+  "flag": "CY",
+  "vtype": "General Cargo Ship",
+  "gt": 2999,
+  "dwt": 4537,
+  "built": "2004",
+  "loaVF": 90,
+  "ts": 1796056246.7579165
+ },
+ "PEGASUS J|140": {
+  "status": "ok",
+  "imo": "9355434",
+  "flag": "AG",
+  "vtype": "Container Ship",
+  "gt": 8273,
+  "dwt": 11025,
+  "built": "2006",
+  "loaVF": 140,
+  "ts": 1796056249.7499776
+ },
+ "MSC YASHI B|330": {
+  "status": "ok",
+  "imo": "9778090",
+  "flag": "PT",
+  "vtype": "Container Ship",
+  "gt": 113112,
+  "dwt": 141838,
+  "built": "2018",
+  "loaVF": 330,
+  "ts": 1796056255.7800367
  }
 }

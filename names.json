@@ -337,7 +337,7 @@
  "JAN D|88": {
   "status": "none",
   "note": "1 exact-name hits, 0 within 2 m",
-  "ts": 1795097165.0777166
+  "ts": 1796167637.9310596
  },
  "ALVANITH|118": {
   "status": "ok",
@@ -375,7 +375,7 @@
  "ISARTAL|88": {
   "status": "ambiguous",
   "note": "2 exact-name hits, 2 within 2 m",
-  "ts": 1793012593.0414212
+  "ts": 1796167588.0180113
  },
  "VANQUISH|100": {
   "status": "ambiguous",
@@ -1132,7 +1132,7 @@
  "BARFLEUR|158": {
   "status": "none",
   "note": "1 exact-name hits, 0 within 2 m",
-  "ts": 1795873880.3225381
+  "ts": 1796167591.1406648
  },
  "BIGLIFT BARENTSZ|173": {
   "status": "ok",
@@ -1921,7 +1921,7 @@
  "AL YASAT II|190": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1795873883.5134134
+  "ts": 1796167594.295855
  },
  "ERSOZ KAYE|190": {
   "status": "ok",
@@ -2656,5 +2656,71 @@
   "built": "2018",
   "loaVF": 330,
   "ts": 1796056255.7800367
+ },
+ "ARKLOW GRACE|88": {
+  "status": "ok",
+  "imo": "9874117",
+  "flag": "NL",
+  "vtype": "General Cargo Ship",
+  "gt": 2999,
+  "dwt": 5150,
+  "built": "2024",
+  "loaVF": 87,
+  "ts": 1796167597.2662418
+ },
+ "MANISA AMELIA|120": {
+  "status": "ok",
+  "imo": "9933456",
+  "flag": "IT",
+  "vtype": "General Cargo Ship",
+  "gt": 6272,
+  "dwt": 8892,
+  "built": "2023",
+  "loaVF": 119,
+  "ts": 1796167600.2384994
+ },
+ "MARIANNE|98": {
+  "status": "ok",
+  "imo": "9474539",
+  "flag": "BE",
+  "vtype": "LPG Tanker",
+  "gt": 3493,
+  "dwt": 4001,
+  "built": "2009",
+  "loaVF": 97,
+  "ts": 1796167609.5951095
+ },
+ "VENTO|88": {
+  "status": "ok",
+  "imo": "9417361",
+  "flag": "PT",
+  "vtype": "LPG Tanker",
+  "gt": 3430,
+  "dwt": 3801,
+  "built": "2010",
+  "loaVF": 88,
+  "ts": 1796167628.66685
+ },
+ "ELBABE|200": {
+  "status": "ok",
+  "imo": "9725471",
+  "flag": "MH",
+  "vtype": "Bulk Carrier",
+  "gt": 34553,
+  "dwt": 60438,
+  "built": "2015",
+  "loaVF": 200,
+  "ts": 1796167631.7664917
+ },
+ "SSI DISCOVERY|200": {
+  "status": "ok",
+  "imo": "9969144",
+  "flag": "MH",
+  "vtype": "Bulk Carrier",
+  "gt": 36142,
+  "dwt": 63712,
+  "built": "2023",
+  "loaVF": 200,
+  "ts": 1796167634.8492455
  }
 }

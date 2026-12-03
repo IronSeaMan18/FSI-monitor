@@ -380,7 +380,7 @@
  "VANQUISH|100": {
   "status": "ambiguous",
   "note": "6 exact-name hits, 2 within 2 m",
-  "ts": 1795960614.7252455
+  "ts": 1796272452.3346984
  },
  "EAGLE II|162": {
   "status": "ok",
@@ -2722,5 +2722,76 @@
   "built": "2023",
   "loaVF": 200,
   "ts": 1796167634.8492455
+ },
+ "SUNNY PALMS|183": {
+  "status": "ok",
+  "imo": "9387724",
+  "flag": "MH",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 29807,
+  "dwt": 46287,
+  "built": "2010",
+  "loaVF": 183,
+  "ts": 1796272442.6830494
+ },
+ "PEAK BORDEAUX|90": {
+  "status": "ok",
+  "imo": "9545039",
+  "flag": "NL",
+  "vtype": "General Cargo Ship",
+  "gt": 2978,
+  "dwt": 3931,
+  "built": "2011",
+  "loaVF": 90,
+  "ts": 1796272445.7027872
+ },
+ "MISJE IRIS|90": {
+  "status": "ok",
+  "imo": "1049728",
+  "flag": "NO",
+  "vtype": "General Cargo Ship",
+  "gt": 3492,
+  "dwt": 5309,
+  "built": "2025",
+  "loaVF": 90,
+  "ts": 1796272455.3415873
+ },
+ "NISSOS SERIFOPOULA|274": {
+  "status": "ok",
+  "imo": "1035557",
+  "flag": "MH",
+  "vtype": "Crude Oil Tanker",
+  "gt": 84269,
+  "dwt": 157952,
+  "built": "2026",
+  "loaVF": 274,
+  "ts": 1796272458.5346563
+ },
+ "FRIDA|150": {
+  "status": "ok",
+  "imo": "9978494",
+  "flag": "DE",
+  "vtype": "Heavy Load Carrier",
+  "gt": 16671,
+  "dwt": 15171,
+  "built": "2026",
+  "loaVF": 149,
+  "ts": 1796272477.7135825
+ },
+ "MOLTENPOWER|120": {
+  "status": "none",
+  "note": "1 exact-name hits, 0 within 2 m",
+  "ts": 1796272480.7331233
+ },
+ "OCEAN7 CAMILLA|100": {
+  "status": "ok",
+  "imo": "9810329",
+  "flag": "PT",
+  "vtype": "General Cargo Ship",
+  "gt": 7498,
+  "dwt": 8442,
+  "built": "2018",
+  "loaVF": 100,
+  "ts": 1796272483.7549658
  }
 }

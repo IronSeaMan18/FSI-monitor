@@ -65,6 +65,17 @@
   "updated": "2026-09-15T09:45:28",
   "verified": false
  },
+ "1064077": {
+  "contact": "",
+  "ism": "EXECUTIVE SHIP MANAGEMENT",
+  "ismEmail": "",
+  "notes": "Commercial manager: DUCK YANG SHIPPING CO LTD",
+  "owner": "HIRO NAVIERA SA",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-03T04:33:11",
+  "verified": false
+ },
  "1066984": {
   "contact": "",
   "ism": "KASUGA SHIPPING CO LTD",
@@ -443,10 +454,10 @@
   "contact": "",
   "ism": "FAVORIET SHIPMANAGEMENT BV",
   "ismEmail": "",
-  "notes": "",
+  "notes": "Commercial manager: WAGENBORG SHIPPING BV",
   "owner": "VLISTBORG BV",
   "phone": "",
-  "source": "magicport-auto",
+  "source": "magicport-auto +contacts from sibling",
   "updated": "2026-09-16T09:39:10",
   "verified": false
  },
@@ -624,6 +635,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-10-16T09:27:43",
+  "verified": false
+ },
+ "9226762": {
+  "contact": "",
+  "ism": "BALTRADER",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "CEMGULF",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-03T04:33:07",
   "verified": false
  },
  "9232204": {
@@ -855,6 +877,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-10-07T11:29:56",
+  "verified": false
+ },
+ "9344502": {
+  "contact": "",
+  "ism": "KOPERVIK SHIP MGMT POLAND",
+  "ismEmail": "",
+  "notes": "Commercial manager: KOPERVIK SHIP MANAGEMENT AS",
+  "owner": "HOGLI AS",
+  "phone": "",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-03T04:33:18",
   "verified": false
  },
  "9346718": {
@@ -1495,6 +1528,17 @@
   "updated": "2026-09-17T09:47:54",
   "verified": false
  },
+ "9505560": {
+  "contact": "",
+  "ism": "FAVORIET SHIPMANAGEMENT BV",
+  "ismEmail": "",
+  "notes": "Commercial manager: WAGENBORG SHIPPING BV",
+  "owner": "WISLABORG BV",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-03T04:33:04",
+  "verified": false
+ },
  "9507374": {
   "contact": "Mr Verbeek",
   "ism": "VERTOM BEREEDERUNGS GMBH",
@@ -1790,6 +1834,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-10-09T11:38:10",
+  "verified": false
+ },
+ "9578024": {
+  "contact": "",
+  "ism": "V SHIPS LTD",
+  "ismEmail": "",
+  "notes": "Commercial manager: CHRISTIANIA GAS A/S",
+  "owner": "GASSHIP SPV APS",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-03T04:33:14",
   "verified": false
  },
  "9578751": {

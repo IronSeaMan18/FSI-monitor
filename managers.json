@@ -395,6 +395,17 @@
   "updated": "2026-10-22T09:48:57",
   "verified": false
  },
+ "9126912": {
+  "contact": "",
+  "ism": "WILSON SHIP MANAGEMENT AS",
+  "ismEmail": "",
+  "notes": "Commercial manager: WILSON EUROCARRIERS AS",
+  "owner": "WILSON SHIPOWNING AS",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-04T05:42:23",
+  "verified": false
+ },
  "9136101": {
   "contact": "",
   "ism": "FAST BALTIC SP Z OO",
@@ -582,6 +593,17 @@
   "updated": "2026-11-20T13:47:26",
   "verified": false
  },
+ "9195688": {
+  "contact": "",
+  "ism": "AMASUS SUPPORT BV",
+  "ismEmail": "info@amasus.nl",
+  "notes": "Commercial manager: AMASUS SHIPPING BV",
+  "owner": "DRAIT SHIPPING LTD",
+  "phone": "+31 596 649 800",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-04T05:42:26",
+  "verified": false
+ },
  "9195729": {
   "contact": "",
   "ism": "RIX SHIPMANAGEMENT SIA",
@@ -591,6 +613,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-11-19T14:04:47",
+  "verified": false
+ },
+ "9197947": {
+  "contact": "",
+  "ism": "SPLIETHOFF'S BEVRACHTINGS BV",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "REDERIJ SLOTERGRACHT",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-04T05:42:17",
   "verified": false
  },
  "9201944": {
@@ -1110,6 +1143,17 @@
   "updated": "2026-09-13T16:00:00",
   "verified": true
  },
+ "9386433": {
+  "contact": "Mr Verbeek",
+  "ism": "VERTOM BEREEDERUNGS GMBH",
+  "ismEmail": "daan.verbeek@vertom.nl",
+  "notes": "Commercial manager: VERTOM UCS HOLDING BV",
+  "owner": "VERTOM PROUD BV",
+  "phone": "+31 10 285 84 39",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-04T05:42:33",
+  "verified": false
+ },
  "9390094": {
   "contact": "",
   "ism": "WESSELS REEDEREI GMBH & CO KG",
@@ -1383,6 +1427,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-11-21T13:12:34",
+  "verified": false
+ },
+ "9464948": {
+  "contact": "",
+  "ism": "SYNERGY MARITIME PVT LTD",
+  "ismEmail": "",
+  "notes": "Commercial manager: NORDEN AS DAMPSKIBSSELSKABET",
+  "owner": "MARITIME JAGUAR LLC",
+  "phone": "",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-04T05:42:20",
   "verified": false
  },
  "9469508": {
@@ -2483,6 +2538,17 @@
   "updated": "2026-09-30T10:52:37",
   "verified": false
  },
+ "9854765": {
+  "contact": "",
+  "ism": "KNUTSEN OAS SHIPPING AS",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "SOLT HOLDING PANAMA 91 SA",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-04T05:42:11",
+  "verified": false
+ },
  "9856799": {
   "contact": "",
   "ism": "UNIBALTIC SP Z OO",
@@ -2536,6 +2602,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-10-08T11:45:07",
+  "verified": false
+ },
+ "9892808": {
+  "contact": "",
+  "ism": "BW EPIC KOSAN MARITIME PTE LTD",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "BW EPIC KOSAN VESSELS THREE",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-04T05:42:08",
   "verified": false
  },
  "9906013": {
@@ -2690,6 +2767,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-10-13T12:26:17",
+  "verified": false
+ },
+ "9953925": {
+  "contact": "",
+  "ism": "SEACON SHIPPING GERMANY GMBH",
+  "ismEmail": "",
+  "notes": "Commercial manager: SEACON SHIPPING GROUP LTD",
+  "owner": "MELSYNBLESS LTD",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-04T05:42:30",
   "verified": false
  },
  "9956513": {
@@ -2932,6 +3020,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-10-17T08:59:01",
+  "verified": false
+ },
+ "9996874": {
+  "contact": "",
+  "ism": "MAASVLIET CV",
+  "ismEmail": "",
+  "notes": "Commercial manager: HARTEL SHIPPING & CHARTERING",
+  "owner": "WAALVLIET BV",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-04T05:42:14",
   "verified": false
  }
 }

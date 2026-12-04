@@ -984,7 +984,7 @@
  "FINNECO I|238": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1796056252.7807055
+  "ts": 1796363003.2152839
  },
  "FPMC 32|184": {
   "status": "ok",
@@ -2219,9 +2219,15 @@
   "ts": 1795182519.9596148
  },
  "WEC DE KOONING|158": {
-  "status": "none",
-  "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1796056243.767583
+  "status": "ok",
+  "imo": "9474395",
+  "flag": "PT",
+  "vtype": "Container Ship",
+  "gt": 12514,
+  "dwt": 14213,
+  "built": "2012",
+  "loaVF": 158,
+  "ts": 1796363017.9647462
  },
  "COE LUISA|139": {
   "status": "ok",
@@ -2793,5 +2799,49 @@
   "built": "2018",
   "loaVF": 100,
   "ts": 1796272483.7549658
+ },
+ "STI PIMLICO|184": {
+  "status": "ok",
+  "imo": "9686871",
+  "flag": "MH",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 24230,
+  "dwt": 38734,
+  "built": "2014",
+  "loaVF": 184,
+  "ts": 1796363006.2544348
+ },
+ "BOW FRATERNITY|159": {
+  "status": "ok",
+  "imo": "1054319",
+  "flag": "SG",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 16222,
+  "dwt": 25443,
+  "built": "2026",
+  "loaVF": 159,
+  "ts": 1796363009.1656325
+ },
+ "ORALORA|90": {
+  "status": "ok",
+  "imo": "9534066",
+  "flag": "DK",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 2918,
+  "dwt": 4139,
+  "built": "2011",
+  "loaVF": 90,
+  "ts": 1796363012.1843088
+ },
+ "CHEM BARIUM|147": {
+  "status": "ok",
+  "imo": "9838670",
+  "flag": "MH",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 12075,
+  "dwt": 19999,
+  "built": "2019",
+  "loaVF": 146,
+  "ts": 1796363015.0643775
  }
 }

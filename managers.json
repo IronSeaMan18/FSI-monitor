@@ -307,6 +307,17 @@
   "updated": "2026-09-25T09:58:01",
   "verified": false
  },
+ "9081318": {
+  "contact": "",
+  "ism": "TRANSPORT NANUK INC",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "TRANSPORT SINAAQ INC",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-05T13:58:36",
+  "verified": false
+ },
  "9098581": {
   "contact": "",
   "ism": "Instituto Español de Oceanografía (IEO-CSIC) — government research vessel, NOT a commercial target",
@@ -813,6 +824,17 @@
   "updated": "2026-10-21T09:48:07",
   "verified": false
  },
+ "9317779": {
+  "contact": "",
+  "ism": "MULBERY MARINE SERVICES INC",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "GERHILD MARITIME INC-PAN",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-05T13:58:33",
+  "verified": false
+ },
  "9320518": {
   "contact": "",
   "ism": "GN GROUP PANAMA ISTANBUL",
@@ -828,10 +850,10 @@
   "contact": "",
   "ism": "BESIKTAS LIKID TASIMACILIK",
   "ismEmail": "",
-  "notes": "",
+  "notes": "Commercial manager: SARAJEVO MARITIME & TRADING",
   "owner": "HATAY SHIPPING & TRADING LTD",
   "phone": "",
-  "source": "magicport-auto",
+  "source": "magicport-auto +contacts from sibling",
   "updated": "2026-11-26T14:40:27",
   "verified": false
  },
@@ -1020,6 +1042,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-09-22T09:36:37",
+  "verified": false
+ },
+ "9357511": {
+  "contact": "",
+  "ism": "DE BOCK MARITIEM BV",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "CONTI-LINES COASTAL NV",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-05T13:58:26",
   "verified": false
  },
  "9359325": {
@@ -1484,6 +1517,17 @@
   "updated": "2026-09-21T10:22:19",
   "verified": false
  },
+ "9477490": {
+  "contact": "",
+  "ism": "BESIKTAS LIKID TASIMACILIK",
+  "ismEmail": "",
+  "notes": "Commercial manager: SARAJEVO MARITIME & TRADING",
+  "owner": "SARAJEVO MARITIME & TRADING",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-05T13:58:42",
+  "verified": false
+ },
  "9489546": {
   "contact": "",
   "ism": "CONCURRENT SHIPMANAGEMENT BV",
@@ -1713,6 +1757,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-09-15T09:45:31",
+  "verified": false
+ },
+ "9543079": {
+  "contact": "",
+  "ism": "MANTAGAS DENIZCILIK VE TICARET",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "BEYLERBEYI SHIPPING INC",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-05T13:58:39",
   "verified": false
  },
  "9544102": {
@@ -2217,6 +2272,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-11-05T12:54:35",
+  "verified": false
+ },
+ "9697507": {
+  "contact": "",
+  "ism": "V SHIPS LTD",
+  "ismEmail": "",
+  "notes": "Commercial manager: ERASMUS CORP",
+  "owner": "FUKUJYU KAIUN/OHRAINBOW",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-05T13:58:29",
   "verified": false
  },
  "9697844": {

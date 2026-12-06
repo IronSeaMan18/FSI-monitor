@@ -380,7 +380,7 @@
  "VANQUISH|100": {
   "status": "ambiguous",
   "note": "6 exact-name hits, 2 within 2 m",
-  "ts": 1796272452.3346984
+  "ts": 1796566189.9286373
  },
  "EAGLE II|162": {
   "status": "ok",
@@ -2787,7 +2787,7 @@
  "MOLTENPOWER|120": {
   "status": "none",
   "note": "1 exact-name hits, 0 within 2 m",
-  "ts": 1796272480.7331233
+  "ts": 1796566196.3197079
  },
  "OCEAN7 CAMILLA|100": {
   "status": "ok",
@@ -2920,5 +2920,10 @@
   "built": "2019",
   "loaVF": 274,
   "ts": 1796479222.0578594
+ },
+ "LADY ADELE|88": {
+  "status": "none",
+  "note": "1 exact-name hits, 0 within 2 m",
+  "ts": 1796566193.1207273
  }
 }

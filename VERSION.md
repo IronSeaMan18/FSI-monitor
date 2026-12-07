@@ -1,9 +1,19 @@
 # FSI Vessel Arrival Monitor — VERSION LOG
-Current production version: **v3.17.1**
+Current production version: **v3.17.2**
 
 Semantics: MAJOR = architecture change | MINOR = feature | PATCH = fix
 Release entries below are **newest first**; standing reference sections
 (data source matrix, standing constraint) are at the end of the file.
+
+## v3.17.2 — Avilés flag cross-check against AIS (B-115)
+User report: WILSON GRIP (IMO 9126912) shown as Malta; VesselFinder shows Bahamas.
+Root cause: Avilés PA CSV still lists MALTA / call sign 9HXV4; AIS broadcasts Bahamas
+(MMSI 311001799, call sign C6IX4) - ship reflagged, port record stale. Avilés flags were taken
+from the PA file only and even written into the flag store, so AIS never corrected them.
+Fix: same rule as Bilbao (v3.15.0) - flags.json (AIS/VesselFinder) wins; on conflict the row shows
+the AIS flag plus "⚠ port: MT" and the flag filter matches either flag. PA flag is no longer saved
+over AIS. refresh_flags.py now re-checks every Avilés IMO against VesselFinder on each daily run.
+Seeded now: 23 Avilés IMOs resolved; 1 conflict (WILSON GRIP MT→BS).
 
 ## v3.17.1 — Bilbao ETA column showing port names (B-114)
 User report: Bilbao rows showed HUELVA / CARTAGENA / ROSTOCK in the ETA column, past dates in "From",

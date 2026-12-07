@@ -416,6 +416,25 @@ def bilbao_crosscheck(flags):
 
 
 
+def aviles_imos():
+    """IMO -> name from the Avilés PA CSV (col 5 name, col 17 IMO; cp1252)."""
+    out = {}
+    try:
+        req = urllib.request.Request(AVILES_CSV, headers={"User-Agent": UA, "Accept": "*/*"})
+        raw = urllib.request.urlopen(req, timeout=20).read()
+        try: txt = raw.decode("utf-8")
+        except UnicodeDecodeError: txt = raw.decode("cp1252", errors="replace")
+        for line in txt.replace("\r", "\n").split("\n"):
+            r = line.split(";")
+            if len(r) < 22: continue
+            imo = re.sub(r"\D", "", r[17] or "")
+            if len(imo) == 7:
+                out[imo] = re.sub(r"\s+", " ", r[5]).strip().upper()
+    except Exception as e:
+        print(f"  Avilés CSV FAILED ({type(e).__name__})")
+    return out
+
+
 def main():
     print("FSI flag seed refresher\n")
     live = None
@@ -441,7 +460,12 @@ def main():
     harvest_vf_ports(flags)
     save_seed(flags)
 
-    todo = [i for i in planned if i not in flags]
+    # B-115: Avilés PA publishes its own (sometimes stale) flag - re-check every
+    # Avilés IMO against AIS each run so reflagged ships are caught.
+    av = aviles_imos()
+    print(f"Avilés PA: {len(av)} IMOs re-checked against AIS every run")
+    planned.update(av)
+    todo = [i for i in planned if i not in flags or i in av]
     print(f"\nplanned: {len(planned)} | known: {len(planned)-len(todo)} | to resolve: {len(todo)}")
     if not todo:
         print("nothing to do — seed already current.")

@@ -1121,6 +1121,17 @@
   "updated": "2026-11-04T12:45:06",
   "verified": false
  },
+ "9369306": {
+  "contact": "Mr Verbeek",
+  "ism": "VERTOM BEREEDERUNGS GMBH",
+  "ismEmail": "daan.verbeek@vertom.nl",
+  "notes": "Commercial manager: VERTOM BEAUTRIDENT BV",
+  "owner": "NSK SHIPPING/R&M HG WAVE",
+  "phone": "+31 10 285 84 39",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-07T16:36:51",
+  "verified": false
+ },
  "9371854": {
   "contact": "Mr Verbeek",
   "ism": "VERTOM BEREEDERUNGS GMBH",
@@ -1836,6 +1847,17 @@
   "updated": "2026-10-09T11:38:13",
   "verified": false
  },
+ "9556818": {
+  "contact": "",
+  "ism": "EMS SHIPMANAGEMENT GMBH & CO",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "EMS CHARTERING GMBH & CO KG",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-07T16:36:45",
+  "verified": false
+ },
  "9557379": {
   "contact": "",
   "ism": "JEB BEREEDERUNGS GMBH",
@@ -2492,6 +2514,17 @@
   "phone": "+65 6329 9190",
   "source": "magicport-auto +contacts from sibling",
   "updated": "2026-11-08T11:39:26",
+  "verified": false
+ },
+ "9748722": {
+  "contact": "",
+  "ism": "GS MARITIME CO LTD",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "EUPHORIA NAVIGATION CO",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-07T16:36:48",
   "verified": false
  },
  "9767716": {

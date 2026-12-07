@@ -984,7 +984,7 @@
  "FINNECO I|238": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1796363003.2152839
+  "ts": 1796661464.0598154
  },
  "FPMC 32|184": {
   "status": "ok",
@@ -1959,7 +1959,7 @@
  "MED TUNCER|124": {
   "status": "none",
   "note": "1 exact-name hits, 0 within 2 m",
-  "ts": 1795873877.152524
+  "ts": 1796661470.243786
  },
  "MARIA|110": {
   "status": "ok",
@@ -2925,5 +2925,49 @@
   "status": "none",
   "note": "1 exact-name hits, 0 within 2 m",
   "ts": 1796566193.1207273
+ },
+ "EEMS DRAIT|90": {
+  "status": "ok",
+  "imo": "9195688",
+  "flag": "NL",
+  "vtype": "General Cargo Ship",
+  "gt": 2218,
+  "dwt": 3650,
+  "built": "2000",
+  "loaVF": 89,
+  "ts": 1796661467.152782
+ },
+ "LADY DIVINA|140": {
+  "status": "ok",
+  "imo": "9354052",
+  "flag": "SM",
+  "vtype": "Bulk Carrier",
+  "gt": 11697,
+  "dwt": 18901,
+  "built": "2007",
+  "loaVF": 140,
+  "ts": 1796661473.3597286
+ },
+ "DELFIN|90": {
+  "status": "ok",
+  "imo": "9173161",
+  "flag": "LV",
+  "vtype": "General Cargo Ship",
+  "gt": 2780,
+  "dwt": 3789,
+  "built": "1998",
+  "loaVF": 89,
+  "ts": 1796661493.174984
+ },
+ "MARIA ATH|181": {
+  "status": "ok",
+  "imo": "9579339",
+  "flag": "MH",
+  "vtype": "Bulk Carrier",
+  "gt": 23204,
+  "dwt": 37913,
+  "built": "2011",
+  "loaVF": 181,
+  "ts": 1796661496.2707326
  }
 }

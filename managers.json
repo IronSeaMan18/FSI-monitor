@@ -2252,6 +2252,17 @@
   "updated": "2026-11-19T14:04:40",
   "verified": false
  },
+ "9675262": {
+  "contact": "",
+  "ism": "SEA TRIBUTE SHIPMANAGEMENT LTD",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "OCEANIC BLUE MARITIME CO",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-08T16:10:37",
+  "verified": false
+ },
  "9675731": {
   "contact": "",
   "ism": "MISUGA KAIUN CO LTD",
@@ -3119,6 +3130,17 @@
   "phone": "+31 10 285 84 39",
   "source": "magicport-auto +contacts from sibling",
   "updated": "2026-11-25T15:15:41",
+  "verified": false
+ },
+ "9993975": {
+  "contact": "",
+  "ism": "WALLEM SHIPMANAGEMENT LTD",
+  "ismEmail": "",
+  "notes": "Commercial manager: BYD HK CO LTD",
+  "owner": "BYD XI'AN MARITIME HK CO LTD",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-08T16:10:41",
   "verified": false
  },
  "9994682": {

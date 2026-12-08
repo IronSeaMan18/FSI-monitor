@@ -337,7 +337,7 @@
  "JAN D|88": {
   "status": "none",
   "note": "1 exact-name hits, 0 within 2 m",
-  "ts": 1796479209.156688
+  "ts": 1796746398.5559385
  },
  "ALVANITH|118": {
   "status": "ok",
@@ -2969,5 +2969,32 @@
   "built": "2011",
   "loaVF": 181,
   "ts": 1796661496.2707326
+ },
+ "CATHERINE|183": {
+  "status": "ambiguous",
+  "note": "4 exact-name hits, 2 within 2 m",
+  "ts": 1796746395.2651353
+ },
+ "GRETA K|160": {
+  "status": "ok",
+  "imo": "9800374",
+  "flag": "MT",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 16408,
+  "dwt": 19876,
+  "built": "2016",
+  "loaVF": 159,
+  "ts": 1796746401.659822
+ },
+ "STORE BAY|175": {
+  "status": "ok",
+  "imo": "9733698",
+  "flag": "PA",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 21115,
+  "dwt": 30711,
+  "built": "2015",
+  "loaVF": 175,
+  "ts": 1796746404.7824688
  }
 }

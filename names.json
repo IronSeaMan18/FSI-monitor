@@ -380,7 +380,7 @@
  "VANQUISH|100": {
   "status": "ambiguous",
   "note": "6 exact-name hits, 2 within 2 m",
-  "ts": 1796566189.9286373
+  "ts": 1796841763.3791037
  },
  "EAGLE II|162": {
   "status": "ok",
@@ -583,7 +583,7 @@
  "FINNECO III|238": {
   "status": "none",
   "note": "1 exact-name hits, 0 within 2 m",
-  "ts": 1795790369.9959311
+  "ts": 1796841769.3860378
  },
  "HELMUT|135": {
   "status": "ok",
@@ -1132,7 +1132,7 @@
  "BARFLEUR|158": {
   "status": "none",
   "note": "1 exact-name hits, 0 within 2 m",
-  "ts": 1796479179.5391772
+  "ts": 1796841729.840362
  },
  "BIGLIFT BARENTSZ|173": {
   "status": "ok",
@@ -2787,7 +2787,7 @@
  "MOLTENPOWER|120": {
   "status": "none",
   "note": "1 exact-name hits, 0 within 2 m",
-  "ts": 1796566196.3197079
+  "ts": 1796841726.830027
  },
  "OCEAN7 CAMILLA|100": {
   "status": "ok",
@@ -2996,5 +2996,126 @@
   "built": "2015",
   "loaVF": 175,
   "ts": 1796746404.7824688
+ },
+ "KOOL BOREAS|300": {
+  "status": "ok",
+  "imo": "9654880",
+  "flag": "LR",
+  "vtype": "LNG Tanker",
+  "gt": 113876,
+  "dwt": 87423,
+  "built": "2015",
+  "loaVF": 300,
+  "ts": 1796841732.8555999
+ },
+ "AMADEUS AQUAMARIJN|88": {
+  "status": "ok",
+  "imo": "9223423",
+  "flag": "NL",
+  "vtype": "General Cargo Ship",
+  "gt": 1898,
+  "dwt": 2688,
+  "built": "2000",
+  "loaVF": 88,
+  "ts": 1796841735.8648973
+ },
+ "HUMBERGRACHT|139": {
+  "status": "ok",
+  "imo": "9433274",
+  "flag": "NL",
+  "vtype": "General Cargo Ship",
+  "gt": 9627,
+  "dwt": 12771,
+  "built": "2009",
+  "loaVF": 138,
+  "ts": 1796841738.8754852
+ },
+ "WILSON ONEGA|83": {
+  "status": "ok",
+  "imo": "9156199",
+  "flag": "BS",
+  "vtype": "General Cargo Ship",
+  "gt": 1864,
+  "dwt": 2516,
+  "built": "1997",
+  "loaVF": 82,
+  "ts": 1796841741.8909028
+ },
+ "ELENORA|86": {
+  "status": "ok",
+  "imo": "9184421",
+  "flag": "PT",
+  "vtype": "General Cargo Ship",
+  "gt": 2469,
+  "dwt": 4023,
+  "built": "2000",
+  "loaVF": 86,
+  "ts": 1796841745.0976932
+ },
+ "ARKLOW MOOR|137": {
+  "status": "ok",
+  "imo": "9509475",
+  "flag": "IE",
+  "vtype": "General Cargo Ship",
+  "gt": 9758,
+  "dwt": 14998,
+  "built": "2011",
+  "loaVF": 136,
+  "ts": 1796841748.1068141
+ },
+ "WILSON GRIMSBY|88": {
+  "status": "ok",
+  "imo": "9056040",
+  "flag": "NO",
+  "vtype": "General Cargo Ship",
+  "gt": 2506,
+  "dwt": 3689,
+  "built": "1993",
+  "loaVF": 88,
+  "ts": 1796841751.1261966
+ },
+ "VLADIMIR RUSANOV|299": {
+  "status": "ok",
+  "imo": "9750701",
+  "flag": "HK",
+  "vtype": "LNG Tanker",
+  "gt": 128806,
+  "dwt": 96844,
+  "built": "2018",
+  "loaVF": 299,
+  "ts": 1796841754.1381412
+ },
+ "STAR ANTWERP|200": {
+  "status": "ok",
+  "imo": "9699036",
+  "flag": "LR",
+  "vtype": "Bulk Carrier",
+  "gt": 36474,
+  "dwt": 63531,
+  "built": "2015",
+  "loaVF": 200,
+  "ts": 1796841757.1457722
+ },
+ "KARLICA|137": {
+  "status": "ok",
+  "imo": "9220354",
+  "flag": "TR",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 8428,
+  "dwt": 12000,
+  "built": "2000",
+  "loaVF": 136,
+  "ts": 1796841766.387337
+ },
+ "BETULA ARROW|200": {
+  "status": "ok",
+  "imo": "9720055",
+  "flag": "PA",
+  "vtype": "General Cargo Ship",
+  "gt": 35503,
+  "dwt": 61007,
+  "built": "2014",
+  "loaVF": 200,
+  "ts": 1796841772.4001875
  }
 }

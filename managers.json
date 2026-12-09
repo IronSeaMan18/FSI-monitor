@@ -32,6 +32,17 @@
   "updated": "2026-11-03T12:35:18",
   "verified": false
  },
+ "1030375": {
+  "contact": "",
+  "ism": "NISMAR SHIPPING LTD",
+  "ismEmail": "",
+  "notes": "Commercial manager: TRANSTAL SHIPPING BV",
+  "owner": "IANA SHIPPING BV",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-09T18:39:51",
+  "verified": false
+ },
  "1047055": {
   "contact": "Sr. Merchán",
   "ism": "NAVIERA MURUETA SAU",
@@ -63,6 +74,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-09-15T09:45:28",
+  "verified": false
+ },
+ "1052139": {
+  "contact": "",
+  "ism": "WILSON SHIP MANAGEMENT AS",
+  "ismEmail": "",
+  "notes": "Commercial manager: WILSON EUROCARRIERS AS",
+  "owner": "WILSON SHIPOWNING AS",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-09T18:39:54",
   "verified": false
  },
  "1064077": {
@@ -734,6 +756,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-09-29T11:02:33",
+  "verified": false
+ },
+ "9277345": {
+  "contact": "Mr Söhl",
+  "ism": "TOM WORDEN GMBH & CO KG",
+  "ismEmail": "stw@navalis.com",
+  "notes": "DPA: Uwe Söhl +49 4141 41 19 621 (24h). Fleet Director Christian Behrmann, Technical Fleet Mgr Marco Kayser, Nautical Fleet Mgr Benjamin Thielemeier. Oldendorf, Germany. Vessel->company link is from a tracker; confirm in Equasis.",
+  "owner": "NAVALIS SHIPPING GMBH & CO KG",
+  "phone": "+49 4144 6190 10",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-09T18:39:48",
   "verified": false
  },
  "9278337": {

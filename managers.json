@@ -2274,6 +2274,17 @@
   "updated": "2026-11-22T13:01:15",
   "verified": false
  },
+ "9671060": {
+  "contact": "",
+  "ism": "ANGLO-EASTERN SHIP MANAGEMENT",
+  "ismEmail": "",
+  "notes": "Commercial manager: FEDNAV LTD",
+  "owner": "FEDERAL OCEANS LTD",
+  "phone": "+852 3940 7000",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-10T20:32:13",
+  "verified": false
+ },
  "9674828": {
   "contact": "",
   "ism": "PETROGAS",
@@ -2943,6 +2954,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-12-04T05:42:30",
+  "verified": false
+ },
+ "9953987": {
+  "contact": "",
+  "ism": "SEACON SHIPPING GERMANY GMBH",
+  "ismEmail": "",
+  "notes": "Commercial manager: SEACON SHIPPING GROUP LTD",
+  "owner": "MELSYNBLESS LTD",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-10T20:32:10",
   "verified": false
  },
  "9956513": {

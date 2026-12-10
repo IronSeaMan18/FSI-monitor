@@ -1959,7 +1959,7 @@
  "MED TUNCER|124": {
   "status": "none",
   "note": "1 exact-name hits, 0 within 2 m",
-  "ts": 1796661470.243786
+  "ts": 1796934842.8045235
  },
  "MARIA|110": {
   "status": "ok",
@@ -3117,5 +3117,109 @@
   "built": "2014",
   "loaVF": 200,
   "ts": 1796841772.4001875
+ },
+ "XT GLORY|133": {
+  "status": "ok",
+  "imo": "1115395",
+  "flag": "SG",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 9181,
+  "dwt": 13000,
+  "built": "2026",
+  "loaVF": 133,
+  "ts": 1796934845.690344
+ },
+ "EEMS BISON|90": {
+  "status": "ok",
+  "imo": "9981180",
+  "flag": "NL",
+  "vtype": "General Cargo Ship",
+  "gt": 2978,
+  "dwt": 4100,
+  "built": "2025",
+  "loaVF": 89,
+  "ts": 1796934848.5732706
+ },
+ "ALDEBARAN|90": {
+  "status": "none",
+  "note": "5 exact-name hits, 0 within 2 m",
+  "ts": 1796934863.4701412
+ },
+ "AL JURF|190": {
+  "status": "ok",
+  "imo": "9456549",
+  "flag": "LR",
+  "vtype": "Bulk Carrier",
+  "gt": 31540,
+  "dwt": 55733,
+  "built": "2011",
+  "loaVF": 190,
+  "ts": 1796934866.3576345
+ },
+ "NIKOLAY URVANTSEV|299": {
+  "status": "ok",
+  "imo": "9750660",
+  "flag": "HK",
+  "vtype": "LNG Tanker",
+  "gt": 128806,
+  "dwt": 96779,
+  "built": "2019",
+  "loaVF": 299,
+  "ts": 1796934869.2496195
+ },
+ "EEMS TRAVELLER|91": {
+  "status": "ok",
+  "imo": "9218234",
+  "flag": "NL",
+  "vtype": "General Cargo Ship",
+  "gt": 2214,
+  "dwt": 2903,
+  "built": "2000",
+  "loaVF": 91,
+  "ts": 1796934872.1344519
+ },
+ "BIRTHE ESSBERGER|100": {
+  "status": "ok",
+  "imo": "9294692",
+  "flag": "PT",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 4473,
+  "dwt": 6203,
+  "built": "2005",
+  "loaVF": 100,
+  "ts": 1796934875.0162873
+ },
+ "KAREELA SPIRIT|250": {
+  "status": "ok",
+  "imo": "9683013",
+  "flag": "MH",
+  "vtype": "Crude Oil Tanker",
+  "gt": 64309,
+  "dwt": 109693,
+  "built": "2016",
+  "loaVF": 250,
+  "ts": 1796934878.0288546
+ },
+ "ANDREA|135": {
+  "status": "ok",
+  "imo": "9333357",
+  "flag": "PT",
+  "vtype": "Container Ship",
+  "gt": 9981,
+  "dwt": 11285,
+  "built": "2005",
+  "loaVF": 134,
+  "ts": 1796934895.890732
+ },
+ "MSC ALANYA|329": {
+  "status": "ok",
+  "imo": "9785483",
+  "flag": "LR",
+  "vtype": "Container Ship",
+  "gt": 113697,
+  "dwt": 141467,
+  "built": "2021",
+  "loaVF": 328,
+  "ts": 1796934898.7792313
  }
 }

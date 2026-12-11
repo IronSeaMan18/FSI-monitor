@@ -2973,7 +2973,7 @@
  "CATHERINE|183": {
   "status": "ambiguous",
   "note": "4 exact-name hits, 2 within 2 m",
-  "ts": 1796746395.2651353
+  "ts": 1797025380.233234
  },
  "GRETA K|160": {
   "status": "ok",
@@ -3221,5 +3221,38 @@
   "built": "2021",
   "loaVF": 328,
   "ts": 1796934898.7792313
+ },
+ "NORMAN|90": {
+  "status": "ok",
+  "imo": "9361342",
+  "flag": "AG",
+  "vtype": "General Cargo Ship",
+  "gt": 2999,
+  "dwt": 4537,
+  "built": "2007",
+  "loaVF": 90,
+  "ts": 1797025396.9519396
+ },
+ "SALACGRIVA|196": {
+  "status": "ok",
+  "imo": "9323390",
+  "flag": "MH",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 30667,
+  "dwt": 52620,
+  "built": "2008",
+  "loaVF": 195,
+  "ts": 1797025400.1311483
+ },
+ "SEADANCER|250": {
+  "status": "ok",
+  "imo": "9997971",
+  "flag": "MT",
+  "vtype": "Crude Oil Tanker",
+  "gt": 62716,
+  "dwt": 113835,
+  "built": "2025",
+  "loaVF": 250,
+  "ts": 1797025403.3370147
  }
 }

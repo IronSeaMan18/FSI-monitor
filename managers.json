@@ -21,6 +21,17 @@
   "updated": "2026-09-23T09:42:07",
   "verified": false
  },
+ "1029003": {
+  "contact": "",
+  "ism": "MARSA MARINE DENIZCILIK AS",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "SKY LBS INC",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-11T21:40:38",
+  "verified": false
+ },
  "1029106": {
   "contact": "",
   "ism": "SIBUM GMBH & CO KG",
@@ -1132,6 +1143,17 @@
   "updated": "2026-09-22T09:36:41",
   "verified": false
  },
+ "9361378": {
+  "contact": "",
+  "ism": "HERMANN LOHMANN SCHIFFAHRTS",
+  "ismEmail": "",
+  "notes": "Commercial manager: LOHMANN BEREEDERUNGEN",
+  "owner": "AMISIA HERMANN LOHMANN",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-11T21:40:35",
+  "verified": false
+ },
  "9361744": {
   "contact": "",
   "ism": "POT SCHEEPVAART",
@@ -1957,6 +1979,17 @@
   "updated": "2026-09-22T09:36:47",
   "verified": false
  },
+ "9559638": {
+  "contact": "",
+  "ism": "EEMS WERKEN BV",
+  "ismEmail": "",
+  "notes": "Commercial manager: KORNET & ZONEN BV",
+  "owner": "STREAM BV",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-11T21:40:31",
+  "verified": false
+ },
  "9559640": {
   "contact": "",
   "ism": "EXECUTIVE SHIP MANAGEMENT",
@@ -2439,6 +2472,17 @@
   "updated": "2026-11-03T12:35:15",
   "verified": false
  },
+ "9707194": {
+  "contact": "",
+  "ism": "EXECUTIVE SHIP MANAGEMENT",
+  "ismEmail": "",
+  "notes": "Commercial manager: ERASMUS SHIPINVEST GROUP LTD",
+  "owner": "SAKAE SHIPPING SA",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-11T21:40:45",
+  "verified": false
+ },
  "9708265": {
   "contact": "",
   "ism": "STELLAR NAVIGATION LTD",
@@ -2470,6 +2514,17 @@
   "phone": "+357 25887200",
   "source": "magicport-auto +contacts from sibling",
   "updated": "2026-10-04T10:52:06",
+  "verified": false
+ },
+ "9719290": {
+  "contact": "",
+  "ism": "EXMAR SHIPMANAGEMENT BV",
+  "ismEmail": "",
+  "notes": "Commercial manager: EXMAR MARINE SA",
+  "owner": "EXMAR SHIPPING BV",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-11T21:40:41",
   "verified": false
  },
  "9719769": {

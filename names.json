@@ -380,7 +380,7 @@
  "VANQUISH|100": {
   "status": "ambiguous",
   "note": "6 exact-name hits, 2 within 2 m",
-  "ts": 1796841763.3791037
+  "ts": 1797107055.3013022
  },
  "EAGLE II|162": {
   "status": "ok",
@@ -583,7 +583,7 @@
  "FINNECO III|238": {
   "status": "none",
   "note": "1 exact-name hits, 0 within 2 m",
-  "ts": 1796841769.3860378
+  "ts": 1797107061.5976837
  },
  "HELMUT|135": {
   "status": "ok",
@@ -3254,5 +3254,16 @@
   "built": "2025",
   "loaVF": 250,
   "ts": 1797025403.3370147
+ },
+ "EMS LIBERTY|94": {
+  "status": "ok",
+  "imo": "1022299",
+  "flag": "AG",
+  "vtype": "General Cargo Ship",
+  "gt": 2995,
+  "dwt": 4700,
+  "built": "2025",
+  "loaVF": 95,
+  "ts": 1797107058.547576
  }
 }

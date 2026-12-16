@@ -54,6 +54,17 @@
   "updated": "2026-12-09T18:39:51",
   "verified": false
  },
+ "1032048": {
+  "contact": "",
+  "ism": "SEACON SHIPMANAGE HK CO LTD",
+  "ismEmail": "",
+  "notes": "Commercial manager: SEACON SHIPPING CO LTD",
+  "owner": "DAWN SHIPPING SA",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-16T00:53:54",
+  "verified": false
+ },
  "1047055": {
   "contact": "Sr. Merchán",
   "ism": "NAVIERA MURUETA SAU",
@@ -283,6 +294,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-09-16T09:39:22",
+  "verified": false
+ },
+ "9005742": {
+  "contact": "",
+  "ism": "WILSON SHIP MANAGEMENT AS",
+  "ismEmail": "",
+  "notes": "Commercial manager: WILSON EUROCARRIERS AS",
+  "owner": "WILSON SHIPOWNING AS",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-16T00:53:50",
   "verified": false
  },
  "9014705": {
@@ -1284,6 +1306,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-12-01T23:25:32",
+  "verified": false
+ },
+ "9392183": {
+  "contact": "",
+  "ism": "CHRISTIANIA SHIPPING A/S",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "HISAMOTO KISEN/PACIFIC LIGHT",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-16T00:54:08",
   "verified": false
  },
  "9393553": {

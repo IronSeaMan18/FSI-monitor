@@ -380,7 +380,7 @@
  "VANQUISH|100": {
   "status": "ambiguous",
   "note": "6 exact-name hits, 2 within 2 m",
-  "ts": 1797107055.3013022
+  "ts": 1797382561.1991725
  },
  "EAGLE II|162": {
   "status": "ok",
@@ -583,7 +583,7 @@
  "FINNECO III|238": {
   "status": "none",
   "note": "1 exact-name hits, 0 within 2 m",
-  "ts": 1797107061.5976837
+  "ts": 1797382576.1819327
  },
  "HELMUT|135": {
   "status": "ok",
@@ -3337,5 +3337,98 @@
   "built": "2008",
   "loaVF": 100,
   "ts": 1797285497.4123197
+ },
+ "SEAWAYS RIO GRANDE|275": {
+  "status": "ok",
+  "imo": "9593438",
+  "flag": "MH",
+  "vtype": "Crude Oil Tanker",
+  "gt": 81346,
+  "dwt": 159056,
+  "built": "2012",
+  "loaVF": 274,
+  "ts": 1797382564.191966
+ },
+ "LADY ARIETTE|88": {
+  "status": "ok",
+  "imo": "9760378",
+  "flag": "NL",
+  "vtype": "General Cargo Ship",
+  "gt": 2544,
+  "dwt": 3702,
+  "built": "2016",
+  "loaVF": 88,
+  "ts": 1797382567.1925728
+ },
+ "WESERTAL|88": {
+  "status": "ok",
+  "imo": "9313668",
+  "flag": "PT",
+  "vtype": "General Cargo Ship",
+  "gt": 2461,
+  "dwt": 3789,
+  "built": "2004",
+  "loaVF": 88,
+  "ts": 1797382570.184145
+ },
+ "MINERVA TYCHI|184": {
+  "status": "ok",
+  "imo": "9723291",
+  "flag": "GR",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 24090,
+  "dwt": 39070,
+  "built": "2016",
+  "loaVF": 184,
+  "ts": 1797382573.1821656
+ },
+ "POSEIDON TRADER|180": {
+  "status": "ok",
+  "imo": "9989326",
+  "flag": "PH",
+  "vtype": "Bulk Carrier",
+  "gt": 25171,
+  "dwt": 40585,
+  "built": "2025",
+  "loaVF": 180,
+  "ts": 1797382579.1706154
+ },
+ "BALTIC SAILOR|83": {
+  "status": "ok",
+  "imo": "9138214",
+  "flag": "LV",
+  "vtype": "General Cargo Ship",
+  "gt": 2280,
+  "dwt": 3110,
+  "built": "1998",
+  "loaVF": 83,
+  "ts": 1797382582.1676843
+ },
+ "LEMLAND|130": {
+  "status": "ok",
+  "imo": "9415040",
+  "flag": "AG",
+  "vtype": "General Cargo Ship",
+  "gt": 6577,
+  "dwt": 8850,
+  "built": "2009",
+  "loaVF": 129,
+  "ts": 1797382585.1535604
+ },
+ "JSP LOJT|90": {
+  "status": "none",
+  "note": "0 exact-name hits, 0 within 2 m",
+  "ts": 1797382588.1419263
+ },
+ "BASAT|132": {
+  "status": "ok",
+  "imo": "9447029",
+  "flag": "MT",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 7260,
+  "dwt": 10745,
+  "built": "2008",
+  "loaVF": 132,
+  "ts": 1797382591.1380885
  }
 }

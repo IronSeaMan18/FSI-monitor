@@ -984,7 +984,7 @@
  "FINNECO I|238": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1796661464.0598154
+  "ts": 1797436053.7118638
  },
  "FPMC 32|184": {
   "status": "ok",
@@ -3430,5 +3430,49 @@
   "built": "2008",
   "loaVF": 132,
   "ts": 1797382591.1380885
+ },
+ "EQUALITY|183": {
+  "status": "ok",
+  "imo": "1068358",
+  "flag": "LR",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 29477,
+  "dwt": 49998,
+  "built": "2026",
+  "loaVF": 183,
+  "ts": 1797436041.2852485
+ },
+ "TOMINI PROSPERITY|200": {
+  "status": "ok",
+  "imo": "9718181",
+  "flag": "MH",
+  "vtype": "Bulk Carrier",
+  "gt": 36415,
+  "dwt": 63503,
+  "built": "2018",
+  "loaVF": 200,
+  "ts": 1797436044.3320146
+ },
+ "VERENA|89": {
+  "status": "ok",
+  "imo": "9387322",
+  "flag": "CY",
+  "vtype": "General Cargo Ship",
+  "gt": 2545,
+  "dwt": 3794,
+  "built": "2009",
+  "loaVF": 89,
+  "ts": 1797436047.50126
+ },
+ "BRENS|119": {
+  "status": "ok",
+  "imo": "9352341",
+  "flag": "PT",
+  "vtype": "General Cargo Ship",
+  "gt": 4968,
+  "dwt": 8292,
+  "built": "2009",
+  "loaVF": 119,
+  "ts": 1797436050.663369
  }
 }

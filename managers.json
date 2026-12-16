@@ -175,6 +175,17 @@
   "updated": "2026-09-13T16:00:00",
   "verified": true
  },
+ "1079694": {
+  "contact": "",
+  "ism": "FAST BALTIC SP Z OO",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "FAST LINES BELGIUM NV",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-16T15:45:42",
+  "verified": false
+ },
  "1090284": {
   "contact": "",
   "ism": "MASTERMIND SHIPMANAGEMENT LTD",
@@ -459,6 +470,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-10-22T09:48:57",
+  "verified": false
+ },
+ "9125671": {
+  "contact": "",
+  "ism": "RIX SHIPMANAGEMENT SIA",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "RIX-VOYAGER SHIPPING LTD",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-16T15:45:38",
   "verified": false
  },
  "9126912": {
@@ -1460,6 +1482,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-10-08T11:45:13",
+  "verified": false
+ },
+ "9434589": {
+  "contact": "",
+  "ism": "BRIESE SHORTSEA GMBH & CO KG",
+  "ismEmail": "",
+  "notes": "Commercial manager: BRIESE SCHIFFAHRTS GMBH & CO",
+  "owner": "KUKELBORG",
+  "phone": "",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-16T15:45:35",
   "verified": false
  },
  "9439216": {

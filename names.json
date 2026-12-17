@@ -3474,5 +3474,27 @@
   "built": "2009",
   "loaVF": 119,
   "ts": 1797436050.663369
+ },
+ "WILSON DIRDAL|88": {
+  "status": "ok",
+  "imo": "9409637",
+  "flag": "PT",
+  "vtype": "General Cargo Ship",
+  "gt": 2452,
+  "dwt": 3785,
+  "built": "2010",
+  "loaVF": 88,
+  "ts": 1797506842.431573
+ },
+ "OCEAN7 CARLOTTA|100": {
+  "status": "ok",
+  "imo": "9810343",
+  "flag": "PT",
+  "vtype": "General Cargo Ship",
+  "gt": 7498,
+  "dwt": 8396,
+  "built": "2018",
+  "loaVF": 100,
+  "ts": 1797506845.3406506
  }
 }

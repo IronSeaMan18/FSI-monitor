@@ -299,7 +299,7 @@
  "MED BLUE JAY|120": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1793012568.2330964
+  "ts": 1797591456.2134209
  },
  "ARKLOW MARSH|137": {
   "status": "ok",
@@ -3496,5 +3496,27 @@
   "built": "2018",
   "loaVF": 100,
   "ts": 1797506845.3406506
+ },
+ "BWEK BREEZE|118": {
+  "status": "ok",
+  "imo": "9892808",
+  "flag": "MT",
+  "vtype": "LPG Tanker",
+  "gt": 6270,
+  "dwt": 6827,
+  "built": "2020",
+  "loaVF": 117,
+  "ts": 1797591453.3142006
+ },
+ "FEDOR LITKE|299": {
+  "status": "ok",
+  "imo": "9768370",
+  "flag": "CY",
+  "vtype": "LNG Tanker",
+  "gt": 128806,
+  "dwt": 96839,
+  "built": "2017",
+  "loaVF": 299,
+  "ts": 1797591459.2177494
  }
 }

@@ -131,6 +131,17 @@
   "updated": "2026-12-03T04:33:11",
   "verified": false
  },
+ "1065033": {
+  "contact": "Sr. Merchán",
+  "ism": "NAVIERA MURUETA SAU",
+  "ismEmail": "admon@navieramurueta.com",
+  "notes": "DPA: Juan Jesús Merchán (listed as 'DPA' on navieramurueta.com/contacto). Inspectors dept +34 94 600 40 64. C/ San Vicente 8, Edificio Albia I 9º, Bilbao. Spanish-language. Email from a directory listing, not seen on the site.",
+  "owner": "ABANCA CORPORACION BANCARIA SA",
+  "phone": "+34 94 600 40 60",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-18T10:55:24",
+  "verified": false
+ },
  "1066984": {
   "contact": "",
   "ism": "KASUGA SHIPPING CO LTD",
@@ -824,6 +835,17 @@
   "updated": "2026-09-29T11:02:33",
   "verified": false
  },
+ "9267704": {
+  "contact": "",
+  "ism": "DE BOCK MARITIEM BV",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "AMADEUS GOLD BV",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-18T10:55:35",
+  "verified": false
+ },
  "9277345": {
   "contact": "Mr Söhl",
   "ism": "TOM WORDEN GMBH & CO KG",
@@ -1440,6 +1462,17 @@
   "updated": "2026-11-02T13:02:18",
   "verified": false
  },
+ "9423853": {
+  "contact": "Sr. Merchán",
+  "ism": "NAVIERA MURUETA SAU",
+  "ismEmail": "admon@navieramurueta.com",
+  "notes": "DPA: Juan Jesús Merchán (listed as 'DPA' on navieramurueta.com/contacto). Inspectors dept +34 94 600 40 64. C/ San Vicente 8, Edificio Albia I 9º, Bilbao. Spanish-language. Email from a directory listing, not seen on the site.",
+  "owner": "ATLANTICO SHIPPING SL",
+  "phone": "+34 94 600 40 60",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-18T10:55:27",
+  "verified": false
+ },
  "9430325": {
   "contact": "",
   "ism": "CAPRAMAR GEMI ISLETMECILIGI",
@@ -1911,6 +1944,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-11-24T15:29:11",
+  "verified": false
+ },
+ "9536064": {
+  "contact": "",
+  "ism": "RDJ SHIP MANAGEMENT BV",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "RDJ DONGESTROOM SHIPPING BV",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-18T10:55:42",
   "verified": false
  },
  "9539365": {

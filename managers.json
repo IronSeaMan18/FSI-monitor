@@ -2309,6 +2309,17 @@
   "updated": "2026-09-26T09:40:49",
   "verified": false
  },
+ "9632947": {
+  "contact": "",
+  "ism": "MARLOW NAVIGATION CO LTD-CYP",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "GENESIS SHIPPING LTD",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-19T10:26:48",
+  "verified": false
+ },
  "9638769": {
   "contact": "Mr Conlon",
   "ism": "ARKLOW SHIPPING NEDERLAND BV",
@@ -2679,6 +2690,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-10-17T08:58:49",
+  "verified": false
+ },
+ "9727182": {
+  "contact": "",
+  "ism": "ANGLO-EASTERN MARITIME SERVICE",
+  "ismEmail": "",
+  "notes": "Commercial manager: CLDN COBELFRET SA",
+  "owner": "COBELFRET PTE LTD",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-19T10:26:44",
   "verified": false
  },
  "9729269": {

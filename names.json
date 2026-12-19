@@ -380,7 +380,7 @@
  "VANQUISH|100": {
   "status": "ambiguous",
   "note": "6 exact-name hits, 2 within 2 m",
-  "ts": 1797382561.1991725
+  "ts": 1797676155.394565
  },
  "EAGLE II|162": {
   "status": "ok",
@@ -583,7 +583,7 @@
  "FINNECO III|238": {
   "status": "none",
   "note": "1 exact-name hits, 0 within 2 m",
-  "ts": 1797382576.1819327
+  "ts": 1797676133.2085955
  },
  "HELMUT|135": {
   "status": "ok",
@@ -3418,7 +3418,7 @@
  "JSP LOJT|90": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1797382588.1419263
+  "ts": 1797676136.4042401
  },
  "BASAT|132": {
   "status": "ok",
@@ -3518,5 +3518,49 @@
   "built": "2017",
   "loaVF": 299,
   "ts": 1797591459.2177494
+ },
+ "TREVILLE|90": {
+  "status": "ok",
+  "imo": "9815331",
+  "flag": "PT",
+  "vtype": "General Cargo Ship",
+  "gt": 3415,
+  "dwt": 4938,
+  "built": "2018",
+  "loaVF": 90,
+  "ts": 1797676139.5391326
+ },
+ "WES ESTHER|90": {
+  "status": "ok",
+  "imo": "9953963",
+  "flag": "PT",
+  "vtype": "General Cargo Ship",
+  "gt": 2518,
+  "dwt": 3809,
+  "built": "2023",
+  "loaVF": 89,
+  "ts": 1797676142.7151227
+ },
+ "NAVIOS HORIZON I|229": {
+  "status": "ok",
+  "imo": "9836385",
+  "flag": "PA",
+  "vtype": "Bulk Carrier",
+  "gt": 43206,
+  "dwt": 81692,
+  "built": "2019",
+  "loaVF": 229,
+  "ts": 1797676145.8918858
+ },
+ "MSC PIONEER IV|240": {
+  "status": "ok",
+  "imo": "9449120",
+  "flag": "MH",
+  "vtype": "Container Ship",
+  "gt": 38364,
+  "dwt": 55301,
+  "built": "2012",
+  "loaVF": 240,
+  "ts": 1797676148.9133492
  }
 }

@@ -299,7 +299,7 @@
  "MED BLUE JAY|120": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1797591456.2134209
+  "ts": 1797856533.2420287
  },
  "ARKLOW MARSH|137": {
   "status": "ok",
@@ -984,7 +984,7 @@
  "FINNECO I|238": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1797436053.7118638
+  "ts": 1797856549.4657016
  },
  "FPMC 32|184": {
   "status": "ok",
@@ -3562,5 +3562,82 @@
   "built": "2012",
   "loaVF": 240,
   "ts": 1797676148.9133492
+ },
+ "ARKLOW BAY|120": {
+  "status": "ok",
+  "imo": "9638771",
+  "flag": "NL",
+  "vtype": "General Cargo Ship",
+  "gt": 5065,
+  "dwt": 8660,
+  "built": "2014",
+  "loaVF": 119,
+  "ts": 1797856526.7138984
+ },
+ "SALAMANCA|215": {
+  "status": "ok",
+  "imo": "9867592",
+  "flag": "FR",
+  "vtype": "Passenger/Ro-Ro Cargo Ship",
+  "gt": 41716,
+  "dwt": 8013,
+  "built": "2021",
+  "loaVF": 214,
+  "ts": 1797856529.9996097
+ },
+ "SOUNDMAR|100": {
+  "status": "ok",
+  "imo": "1031575",
+  "flag": "CY",
+  "vtype": "General Cargo Ship",
+  "gt": 4487,
+  "dwt": 5993,
+  "built": "2025",
+  "loaVF": 100,
+  "ts": 1797856536.489627
+ },
+ "EDZARD CIRKSENA|89": {
+  "status": "ok",
+  "imo": "9375824",
+  "flag": "AG",
+  "vtype": "General Cargo Ship",
+  "gt": 2451,
+  "dwt": 3630,
+  "built": "2008",
+  "loaVF": 88,
+  "ts": 1797856539.7303135
+ },
+ "GEORGIY USHAKOV|299": {
+  "status": "ok",
+  "imo": "9750749",
+  "flag": "HK",
+  "vtype": "LNG Tanker",
+  "gt": 128969,
+  "dwt": 96796,
+  "built": "2019",
+  "loaVF": 299,
+  "ts": 1797856542.9806845
+ },
+ "BUCCOO REEF|175": {
+  "status": "ok",
+  "imo": "9733674",
+  "flag": "PA",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 21101,
+  "dwt": 30723,
+  "built": "2015",
+  "loaVF": 175,
+  "ts": 1797856546.2222354
+ },
+ "EAGLE KINABALU|244": {
+  "status": "ok",
+  "imo": "9422196",
+  "flag": "SG",
+  "vtype": "Crude Oil Tanker",
+  "gt": 60379,
+  "dwt": 107481,
+  "built": "2011",
+  "loaVF": 244,
+  "ts": 1797856552.739251
  }
 }

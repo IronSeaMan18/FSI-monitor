@@ -296,6 +296,17 @@
   "updated": "2026-12-01T23:25:28",
   "verified": false
  },
+ "8716100": {
+  "contact": "",
+  "ism": "HEINZ CORLEIS REEDEREI KG",
+  "ismEmail": "",
+  "notes": "Commercial manager: TRULSEN CHARTERING GMBH & CO",
+  "owner": "TRULSEN CHARTERING GMBH & CO",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-21T12:33:24",
+  "verified": false
+ },
  "9001813": {
   "contact": "",
   "ism": "HAV SHIP MANAGEMENT AS",
@@ -789,6 +800,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-12-03T04:33:07",
+  "verified": false
+ },
+ "9229128": {
+  "contact": "",
+  "ism": "WILSON SHIP MANAGEMENT AS",
+  "ismEmail": "",
+  "notes": "Commercial manager: WILSON EUROCARRIERS AS",
+  "owner": "WILSON SHIPOWNING AS",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-21T12:33:27",
   "verified": false
  },
  "9232204": {
@@ -2811,6 +2833,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-12-07T16:36:48",
+  "verified": false
+ },
+ "9757125": {
+  "contact": "Mr Conlon",
+  "ism": "ARKLOW SHIPPING ULC",
+  "ismEmail": "technical@asl.ie",
+  "notes": "John Conlon, Marine Superintendent / DPA, +353 86 3088836. Technical Director Iain Shirley. North Beach, Arklow, Co. Wicklow.",
+  "owner": "CRINNIS SHIPPING LTD",
+  "phone": "+353 402 39901",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-21T12:33:34",
   "verified": false
  },
  "9767716": {

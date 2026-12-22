@@ -380,7 +380,7 @@
  "VANQUISH|100": {
   "status": "ambiguous",
   "note": "6 exact-name hits, 2 within 2 m",
-  "ts": 1797676155.394565
+  "ts": 1797942367.9738042
  },
  "EAGLE II|162": {
   "status": "ok",
@@ -3418,7 +3418,7 @@
  "JSP LOJT|90": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1797676136.4042401
+  "ts": 1797942358.0786521
  },
  "BASAT|132": {
   "status": "ok",
@@ -3639,5 +3639,60 @@
   "built": "2011",
   "loaVF": 244,
   "ts": 1797856552.739251
+ },
+ "MARIE|89": {
+  "status": "ok",
+  "imo": "8612055",
+  "flag": "SE",
+  "vtype": "Passenger/Ro-Ro Cargo Ship",
+  "gt": 734,
+  "dwt": 820,
+  "built": "1987",
+  "loaVF": 90,
+  "ts": 1797942345.373059
+ },
+ "INGA ESSBERGER|118": {
+  "status": "ok",
+  "imo": "9191668",
+  "flag": "PT",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 4670,
+  "dwt": 6414,
+  "built": "2000",
+  "loaVF": 118,
+  "ts": 1797942348.554052
+ },
+ "ARKLOW VENUS|87": {
+  "status": "ok",
+  "imo": "9772591",
+  "flag": "NL",
+  "vtype": "General Cargo Ship",
+  "gt": 2999,
+  "dwt": 5171,
+  "built": "2018",
+  "loaVF": 87,
+  "ts": 1797942351.7326076
+ },
+ "ORACLIFF|92": {
+  "status": "ok",
+  "imo": "9229532",
+  "flag": "DK",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 2144,
+  "dwt": 3701,
+  "built": "2002",
+  "loaVF": 91,
+  "ts": 1797942354.9073195
+ },
+ "EUGENIA B|180": {
+  "status": "ok",
+  "imo": "9743215",
+  "flag": "MH",
+  "vtype": "Bulk Carrier",
+  "gt": 24868,
+  "dwt": 39000,
+  "built": "2015",
+  "loaVF": 180,
+  "ts": 1797942361.2489774
  }
 }

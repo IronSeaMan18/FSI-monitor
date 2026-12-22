@@ -571,6 +571,17 @@
   "updated": "2026-11-28T13:50:21",
   "verified": false
  },
+ "9150494": {
+  "contact": "",
+  "ism": "WILSON SHIP MANAGEMENT AS",
+  "ismEmail": "",
+  "notes": "Commercial manager: WILSON EUROCARRIERS AS",
+  "owner": "WILSON SHIPOWNING AS",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-22T12:23:18",
+  "verified": false
+ },
  "9150509": {
   "contact": "Mr Mirkovic",
   "ism": "Wilson Ship Management AS",
@@ -1559,6 +1570,17 @@
   "phone": "",
   "source": "magicport-auto +contacts from sibling",
   "updated": "2026-12-16T15:45:35",
+  "verified": false
+ },
+ "9434759": {
+  "contact": "",
+  "ism": "HANSA SHIP MANAGEMENT OU",
+  "ismEmail": "",
+  "notes": "Commercial manager: HANSA SHIPPING LTD-MTA",
+  "owner": "HS KRISTA OU",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-22T12:23:12",
   "verified": false
  },
  "9439216": {
@@ -3108,6 +3130,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-11-10T13:13:03",
+  "verified": false
+ },
+ "9931472": {
+  "contact": "",
+  "ism": "FORESTWAVE NAVIGATION BV",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "FWN ATLANTIC REDERIJ",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-22T12:23:21",
   "verified": false
  },
  "9933456": {

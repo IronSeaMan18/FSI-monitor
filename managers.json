@@ -307,6 +307,17 @@
   "updated": "2026-12-21T12:33:24",
   "verified": false
  },
+ "8805602": {
+  "contact": "",
+  "ism": "NORWEST SHIP MANAGEMENT AS",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "NFH 241124 AS",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-23T11:57:55",
+  "verified": false
+ },
  "9001813": {
   "contact": "",
   "ism": "HAV SHIP MANAGEMENT AS",
@@ -945,6 +956,17 @@
   "updated": "2026-09-15T09:45:25",
   "verified": false
  },
+ "9313694": {
+  "contact": "",
+  "ism": "WILSON SHIP MANAGEMENT AS",
+  "ismEmail": "",
+  "notes": "Commercial manager: WILSON EUROCARRIERS AS",
+  "owner": "WILSON SHIPOWNING AS",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-23T11:58:04",
+  "verified": false
+ },
  "9313709": {
   "contact": "",
   "ism": "WILSON SHIP MANAGEMENT AS",
@@ -1187,6 +1209,17 @@
   "updated": "2026-09-27T10:20:24",
   "verified": false
  },
+ "9354571": {
+  "contact": "",
+  "ism": "CHRISTIANIA SHIP MANAGEMENT",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "LS-MHL31 CO LTD",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-23T11:58:10",
+  "verified": false
+ },
  "9356878": {
   "contact": "",
   "ism": "HS SERVICE GMBH & CO KG",
@@ -1328,6 +1361,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-11-05T12:54:28",
+  "verified": false
+ },
+ "9375836": {
+  "contact": "Mr Verbeek",
+  "ism": "VERTOM BEREEDERUNGS GMBH",
+  "ismEmail": "daan.verbeek@vertom.nl",
+  "notes": "Commercial manager: BOJEN-SCHIFFAHRTSBETRIEB EK",
+  "owner": "IMEL ABDENA VERTOM-BOJEN",
+  "phone": "+31 10 285 84 39",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-23T11:58:01",
   "verified": false
  },
  "9376050": {
@@ -1713,6 +1757,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-11-22T13:01:12",
+  "verified": false
+ },
+ "9470492": {
+  "contact": "",
+  "ism": "VITA MANAGEMENT SA",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "OCEAN SHIPPING INTERNATIONAL",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-23T11:57:45",
   "verified": false
  },
  "9470844": {
@@ -2307,6 +2362,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-11-11T12:23:36",
+  "verified": false
+ },
+ "9613068": {
+  "contact": "",
+  "ism": "SINCERE NAVIGATION CORP-CHT",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "MAXSON SHIPPING INC",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-23T11:57:49",
   "verified": false
  },
  "9620994": {
@@ -3286,6 +3352,17 @@
   "updated": "2026-11-11T12:23:15",
   "verified": false
  },
+ "9963009": {
+  "contact": "",
+  "ism": "OCEAN STAR SHIPPING GMBH & CO",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "EMMA B MBH & CO KG",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-23T11:57:52",
+  "verified": false
+ },
  "9966867": {
   "contact": "",
   "ism": "APEX SHIP MANAGEMENT PTE LTD",
@@ -3306,6 +3383,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-11-30T16:29:56",
+  "verified": false
+ },
+ "9968138": {
+  "contact": "",
+  "ism": "JEBSEN SHIPPING PARTNERS MGMT",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "JSP LOJT SCHIFFAHRT GMBH & CO",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-23T11:58:07",
   "verified": false
  },
  "9968229": {

@@ -2254,6 +2254,17 @@
   "updated": "2026-11-22T13:01:08",
   "verified": false
  },
+ "9566291": {
+  "contact": "",
+  "ism": "HARTMANN GAS CARRIERS GERMANY",
+  "ismEmail": "",
+  "notes": "Commercial manager: CHEMGAS SHIPPING BV",
+  "owner": "CHEMGAS SHIPPING BV",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-24T12:04:52",
+  "verified": false
+ },
  "9566552": {
   "contact": "",
   "ism": "SEACOAST LTD",
@@ -3361,6 +3372,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-12-23T11:57:52",
+  "verified": false
+ },
+ "9965708": {
+  "contact": "",
+  "ism": "MMS BULKSHIP MANAGEMENT SNG",
+  "ismEmail": "",
+  "notes": "Commercial manager: MEIJI SHIPPING CO LTD",
+  "owner": "CHIJIN SHIPPING SA",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-24T12:04:55",
   "verified": false
  },
  "9966867": {

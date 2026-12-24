@@ -3782,5 +3782,38 @@
   "built": "2011",
   "loaVF": 274,
   "ts": 1798027271.0327554
+ },
+ "URSULA ESSBERGER|100": {
+  "status": "ok",
+  "imo": "9480992",
+  "flag": "PT",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 4807,
+  "dwt": 5322,
+  "built": "2011",
+  "loaVF": 99,
+  "ts": 1798114040.4667222
+ },
+ "IMERA|143": {
+  "status": "ok",
+  "imo": "9458066",
+  "flag": "MT",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 9104,
+  "dwt": 14391,
+  "built": "2011",
+  "loaVF": 143,
+  "ts": 1798114053.413117
+ },
+ "SEAWISH|250": {
+  "status": "ok",
+  "imo": "1014101",
+  "flag": "MT",
+  "vtype": "Crude Oil Tanker",
+  "gt": 62773,
+  "dwt": 113949,
+  "built": "2025",
+  "loaVF": 250,
+  "ts": 1798114056.538483
  }
 }

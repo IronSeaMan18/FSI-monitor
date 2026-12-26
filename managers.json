@@ -736,6 +736,17 @@
   "updated": "2026-11-20T13:47:26",
   "verified": false
  },
+ "9195676": {
+  "contact": "",
+  "ism": "KOPERVIK SHIP MGMT POLAND",
+  "ismEmail": "",
+  "notes": "Commercial manager: KOPERVIK SHIP MANAGEMENT AS",
+  "owner": "KOPERVIK SHIP INVEST AS",
+  "phone": "",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-26T11:25:07",
+  "verified": false
+ },
  "9195688": {
   "contact": "",
   "ism": "AMASUS SUPPORT BV",
@@ -2679,6 +2690,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-11-05T12:54:35",
+  "verified": false
+ },
+ "9693563": {
+  "contact": "",
+  "ism": "THENAMARIS CONBULK INC",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "EXCELSIOR MARINE INC",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-26T11:25:04",
   "verified": false
  },
  "9697507": {

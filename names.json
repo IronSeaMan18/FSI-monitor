@@ -380,7 +380,7 @@
  "VANQUISH|100": {
   "status": "ambiguous",
   "note": "6 exact-name hits, 2 within 2 m",
-  "ts": 1797942367.9738042
+  "ts": 1798284450.7663805
  },
  "EAGLE II|162": {
   "status": "ok",
@@ -3418,7 +3418,7 @@
  "JSP LOJT|90": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1797942358.0786521
+  "ts": 1798284444.2050548
  },
  "BASAT|132": {
   "status": "ok",

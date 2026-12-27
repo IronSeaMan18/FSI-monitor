@@ -2045,6 +2045,17 @@
   "updated": "2026-10-15T09:34:42",
   "verified": false
  },
+ "9518983": {
+  "contact": "Mr Söhl",
+  "ism": "TOM WORDEN GMBH & CO KG",
+  "ismEmail": "stw@navalis.com",
+  "notes": "DPA: Uwe Söhl +49 4141 41 19 621 (24h). Fleet Director Christian Behrmann, Technical Fleet Mgr Marco Kayser, Nautical Fleet Mgr Benjamin Thielemeier. Oldendorf, Germany. Vessel->company link is from a tracker; confirm in Equasis.",
+  "owner": "JADELAND GMBH & CO KG",
+  "phone": "+49 4144 6190 10",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-27T11:33:42",
+  "verified": false
+ },
  "9523952": {
   "contact": "",
   "ism": "CARISBROOKE SHIPPING LTD",

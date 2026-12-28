@@ -299,7 +299,7 @@
  "MED BLUE JAY|120": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1798199825.7122498
+  "ts": 1798466026.8667333
  },
  "ARKLOW MARSH|137": {
   "status": "ok",
@@ -984,7 +984,7 @@
  "FINNECO I|238": {
   "status": "none",
   "note": "0 exact-name hits, 0 within 2 m",
-  "ts": 1798199828.5954585
+  "ts": 1798466029.7664583
  },
  "FPMC 32|184": {
   "status": "ok",
@@ -3815,5 +3815,60 @@
   "built": "2025",
   "loaVF": 250,
   "ts": 1798114056.538483
+ },
+ "YASA AQUALINA|244": {
+  "status": "ok",
+  "imo": "9469687",
+  "flag": "MH",
+  "vtype": "Crude Oil Tanker",
+  "gt": 57682,
+  "dwt": 105304,
+  "built": "2011",
+  "loaVF": 244,
+  "ts": 1798466032.7608783
+ },
+ "ONEGO GABRIELA|133": {
+  "status": "ok",
+  "imo": "9580780",
+  "flag": "AG",
+  "vtype": "General Cargo Ship",
+  "gt": 6351,
+  "dwt": 9770,
+  "built": "2012",
+  "loaVF": 132,
+  "ts": 1798466035.6588967
+ },
+ "EEMSLIFT ELLEN|112": {
+  "status": "ok",
+  "imo": "9671474",
+  "flag": "NL",
+  "vtype": "General Cargo Ship",
+  "gt": 5460,
+  "dwt": 4432,
+  "built": "2014",
+  "loaVF": 112,
+  "ts": 1798466038.6009657
+ },
+ "AFRICAN CRATE|180": {
+  "status": "ok",
+  "imo": "9657870",
+  "flag": "BS",
+  "vtype": "Bulk Carrier",
+  "gt": 24785,
+  "dwt": 39049,
+  "built": "2014",
+  "loaVF": 180,
+  "ts": 1798466041.493074
+ },
+ "IPANEMA|274": {
+  "status": "ok",
+  "imo": "9996410",
+  "flag": "MH",
+  "vtype": "Crude Oil Tanker",
+  "gt": 86311,
+  "dwt": 158413,
+  "built": "2024",
+  "loaVF": 274,
+  "ts": 1798466047.6093333
  }
 }

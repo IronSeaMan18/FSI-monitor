@@ -380,7 +380,7 @@
  "VANQUISH|100": {
   "status": "ambiguous",
   "note": "6 exact-name hits, 2 within 2 m",
-  "ts": 1798284450.7663805
+  "ts": 1798550350.260819
  },
  "EAGLE II|162": {
   "status": "ok",
@@ -3870,5 +3870,38 @@
   "built": "2024",
   "loaVF": 274,
   "ts": 1798466047.6093333
+ },
+ "ARKLOW VALOUR|87": {
+  "status": "ok",
+  "imo": "9772565",
+  "flag": "NL",
+  "vtype": "General Cargo Ship",
+  "gt": 2999,
+  "dwt": 5159,
+  "built": "2017",
+  "loaVF": 87,
+  "ts": 1798550337.1955214
+ },
+ "HARMONICS|181": {
+  "status": "ok",
+  "imo": "9799680",
+  "flag": "SG",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 22988,
+  "dwt": 37258,
+  "built": "2019",
+  "loaVF": 180,
+  "ts": 1798550340.387583
+ },
+ "YM URANUS|120": {
+  "status": "ok",
+  "imo": "9452763",
+  "flag": "MT",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 4829,
+  "dwt": 6970,
+  "built": "2008",
+  "loaVF": 119,
+  "ts": 1798550343.5742133
  }
 }

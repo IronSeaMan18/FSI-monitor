@@ -1187,6 +1187,17 @@
   "updated": "2026-12-03T04:33:18",
   "verified": false
  },
+ "9344538": {
+  "contact": "Mr Conlon",
+  "ism": "ARKLOW SHIPPING ULC",
+  "ismEmail": "technical@asl.ie",
+  "notes": "John Conlon, Marine Superintendent / DPA, +353 86 3088836. Technical Director Iain Shirley. North Beach, Arklow, Co. Wicklow.",
+  "owner": "INVERMORE SHIPPING LTD",
+  "phone": "+353 402 39901",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-30T12:30:34",
+  "verified": false
+ },
  "9346718": {
   "contact": "",
   "ism": "NAVIGIA SHIPMANAGEMENT BV",
@@ -1295,6 +1306,17 @@
   "phone": "",
   "source": "magicport-auto",
   "updated": "2026-12-23T11:58:10",
+  "verified": false
+ },
+ "9356529": {
+  "contact": "",
+  "ism": "CONCURRENT SHIPMANAGEMENT BV",
+  "ismEmail": "",
+  "notes": "Commercial manager: WAGENBORG SHIPPING BV",
+  "owner": "WAGENBORG SHIPOWNERS 2 BV",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-30T12:30:37",
   "verified": false
  },
  "9356878": {

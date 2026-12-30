@@ -3903,5 +3903,87 @@
   "built": "2008",
   "loaVF": 119,
   "ts": 1798550343.5742133
+ },
+ "STI COMANDANTE|184": {
+  "status": "ok",
+  "imo": "9686857",
+  "flag": "MH",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 24230,
+  "dwt": 38734,
+  "built": "2014",
+  "loaVF": 184,
+  "ts": 1798633974.6671803
+ },
+ "ATLANTIC CORAL|250": {
+  "status": "none",
+  "note": "1 exact-name hits, 0 within 2 m",
+  "ts": 1798633977.7244403
+ },
+ "POLSTEAM INSKO|200": {
+  "status": "ok",
+  "imo": "9984833",
+  "flag": "PT",
+  "vtype": "General Cargo Ship",
+  "gt": 22737,
+  "dwt": 37630,
+  "built": "2025",
+  "loaVF": 200,
+  "ts": 1798633980.7320077
+ },
+ "BALTIC TIMBER|89": {
+  "status": "ok",
+  "imo": "1029091",
+  "flag": "PT",
+  "vtype": "General Cargo Ship",
+  "gt": 2518,
+  "dwt": 3850,
+  "built": "2026",
+  "loaVF": 89,
+  "ts": 1798633983.6229496
+ },
+ "MED CANARY|120": {
+  "status": "ok",
+  "imo": "9544358",
+  "flag": "MT",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 5633,
+  "dwt": 8199,
+  "built": "2022",
+  "loaVF": 120,
+  "ts": 1798633986.514943
+ },
+ "SAKURA PRINCESS|229": {
+  "status": "ok",
+  "imo": "9358541",
+  "flag": "LR",
+  "vtype": "Crude Oil Tanker",
+  "gt": 55909,
+  "dwt": 105365,
+  "built": "2007",
+  "loaVF": 229,
+  "ts": 1798633989.4069197
+ },
+ "NV MARLIN|122": {
+  "status": "ok",
+  "imo": "9489572",
+  "flag": "PA",
+  "vtype": "Chemical/Oil Products Tanker",
+  "gt": 4366,
+  "dwt": 6266,
+  "built": "2009",
+  "loaVF": 122,
+  "ts": 1798633992.3029459
+ },
+ "BROOMPARK|180": {
+  "status": "ok",
+  "imo": "9989247",
+  "flag": "GB",
+  "vtype": "Bulk Carrier",
+  "gt": 25171,
+  "dwt": 40552,
+  "built": "2023",
+  "loaVF": 180,
+  "ts": 1798633995.1815581
  }
 }

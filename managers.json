@@ -3286,6 +3286,17 @@
   "updated": "2026-09-27T10:20:27",
   "verified": false
  },
+ "9884667": {
+  "contact": "",
+  "ism": "BALTRADER",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "CEMCLIPPER SCHIFFFAHRTSGMBH",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2026-12-31T12:51:15",
+  "verified": false
+ },
  "9884966": {
   "contact": "",
   "ism": "SEAMAR MANAGEMENT SA",
@@ -3647,6 +3658,17 @@
   "phone": "+852 3940 7000",
   "source": "magicport-auto +contacts from sibling",
   "updated": "2026-10-15T09:34:48",
+  "verified": false
+ },
+ "9975399": {
+  "contact": "",
+  "ism": "ANGLO-EASTERN SHIP MANAGEMENT",
+  "ismEmail": "",
+  "notes": "Commercial manager: FEDNAV LTD",
+  "owner": "FEDERAL TRIDENT LTD",
+  "phone": "+852 3940 7000",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2026-12-31T12:51:18",
   "verified": false
  },
  "9975442": {

@@ -1572,6 +1572,17 @@
   "updated": "2026-10-12T12:43:54",
   "verified": false
  },
+ "9394234": {
+  "contact": "",
+  "ism": "ERSHIP SAU",
+  "ismEmail": "adm.mad@ership.com",
+  "notes": "Commercial manager: TUDELA VEGUIN",
+  "owner": "ERSHIP INTERNACIONAL SA",
+  "phone": "+34 914 263 400",
+  "source": "magicport-auto +contacts from sibling",
+  "updated": "2027-01-02T11:55:45",
+  "verified": false
+ },
  "9395276": {
   "contact": "",
   "ism": "MERIAURA OY",
@@ -3086,6 +3097,17 @@
   "phone": "+65 6329 9190",
   "source": "magicport-auto +contacts from sibling",
   "updated": "2026-11-08T11:39:26",
+  "verified": false
+ },
+ "9744831": {
+  "contact": "",
+  "ism": "EASTERN PACIFIC SHIPPING PTE",
+  "ismEmail": "",
+  "notes": "",
+  "owner": "VONIKI MARINE SINGAPORE PTE",
+  "phone": "",
+  "source": "magicport-auto",
+  "updated": "2027-01-02T11:55:41",
   "verified": false
  },
  "9748722": {
